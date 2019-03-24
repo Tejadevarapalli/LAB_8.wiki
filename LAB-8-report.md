@@ -8,6 +8,7 @@
                   Teja Devarapalli-5
 
 **Assignment**:
+
 •	Should include both wiki link and a 2-minute video link about the work done.
 
 •	Understand the use case.
