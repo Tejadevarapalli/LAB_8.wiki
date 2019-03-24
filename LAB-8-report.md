@@ -1,23 +1,40 @@
                                     **ADVANCED SOFTWARE ENGINEERING**
                                         ** LAB ASSIGNMENT-8**
 
-TEAM ID:5-2
-TEAM MEMBERS: Rahul Dhamerla-7
-              Teja Devarapalli-5
-Assignment:
+
+**TEAM ID**:5-2
+
+**TEAM MEMBERS**: Rahul Dhamerla-7
+                  Teja Devarapalli-5
+
+**Assignment**:
 •	Should include both wiki link and a 2-minute video link about the work done.
+
 •	Understand the use case.
+
 •	Perform User Authentication with Email and Password using JWT token. No Database is Required.
+
 •	UI is needed.
-Steps:
+
+**Steps**:
+
 •	Create a token when user logged in.
+
 •	Navigate to the home page where you have a display user info button.
+
 •	On click of button validate the token and return the payload.
 
 Requirements:
+
 •	Webstorm
+
 •	Angular
+
 •	Html5, CSS3
+
 •	TypeScript
+
 •	Express JS
+
 •	JWT
+
