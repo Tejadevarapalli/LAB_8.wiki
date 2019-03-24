@@ -58,3 +58,17 @@
 ![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/Login%20screen.JPG)
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/Details%20and%20local%20storage.JPG)
+
+**Contributions**:
+
+**Teja Devarapalli**:
+
+1.JWT logic
+
+2.Mapping express logic with angular
+
+**Rahul Dhamerla**:
+
+1.Login and details pages and component logic
+
+2.Documentation
