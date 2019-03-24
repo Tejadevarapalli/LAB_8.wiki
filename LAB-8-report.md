@@ -39,3 +39,22 @@
 
 •	JWT
 
+**Design/Implementation**:
+
+•      Command to create the application: npm init
+•      Command to Create the WebToken setup: npm install express jsonwebtoken
+•      Command to execute the application: nodemon
+
+**Source code**:
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/login%20component.JPG)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/details%20component.JPG)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/app%20js.JPG)
+
+**Output**:
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/Login%20screen.JPG)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB_8/master/Screenshots/Details%20and%20local%20storage.JPG)
